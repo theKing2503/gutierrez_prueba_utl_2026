@@ -1,3 +1,45 @@
+﻿# Entorno virtual
 .venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*backup*
+*preview*
+*revision*
+
+# Controles locales
+outputs/diagnostico_schema.txt
+outputs/prueba_sql.txt
+outputs/scatter_metricas.txt
+
+# Copias temporales del dashboard
+dashboard/index_*.html
+dashboard/preview_*.html
+dashboard/revision_*.html
+
+# Copias de bases de datos
+db/*backup*.db
+
+# Base distribuida como GitHub Release asset
+db/puestos_2026.db
+releases/puestos_2026.zip
+
 __pycache__/
 *.pyc

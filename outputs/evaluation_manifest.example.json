@@ -1,0 +1,46 @@
+﻿{
+  "meta": {
+    "nombre": "FERNEY DAVID GUTIERREZ SANDOVAL",
+    "email": "fgutierrezs@unal.edu.co",
+    "repositorio": "https://github.com/theKing2503/gutierrez_prueba_utl_2026",
+    "generado_utc": "2026-01-01T00:00:00+00:00",
+    "version": "1.0"
+  },
+  "estado_general": "OK",
+  "archivos": {
+    "ok": true,
+    "faltantes": []
+  },
+  "base_datos": {
+    "ok": true,
+    "municipios": {
+      "TUNJA": 424,
+      "PAIPA": 95,
+      "SOGAMOSO": 301,
+      "DUITAMA": 287
+    }
+  },
+  "sql": [
+    {
+      "reto": "3.1",
+      "ok": true
+    },
+    {
+      "reto": "3.2",
+      "ok": true
+    },
+    {
+      "reto": "3.3",
+      "ok": true
+    }
+  ],
+  "dashboard": {
+    "ok": true
+  },
+  "visualizaciones": {
+    "ok": true
+  },
+  "readme": {
+    "ok": true
+  }
+}

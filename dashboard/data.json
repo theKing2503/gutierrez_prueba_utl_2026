@@ -1,0 +1,1011 @@
+{
+  "meta": {
+    "titulo": "Resultados electorales Boyacá 2026",
+    "municipios": [
+      "TUNJA",
+      "PAIPA",
+      "SOGAMOSO",
+      "DUITAMA"
+    ],
+    "corporaciones": [
+      "CA",
+      "SE"
+    ],
+    "homologacion_verde": {
+      "codpar_ca": 5,
+      "codpar_se": 57
+    }
+  },
+  "comparativo_ca": [
+    {
+      "municipio": "TUNJA",
+      "votos_ca": 72461
+    },
+    {
+      "municipio": "PAIPA",
+      "votos_ca": 16807
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "votos_ca": 50881
+    },
+    {
+      "municipio": "DUITAMA",
+      "votos_ca": 48187
+    }
+  ],
+  "top_candidatos_ca": [
+    {
+      "municipio": "DUITAMA",
+      "posicion": 1,
+      "candidato_codigo": "106",
+      "candidato": "HECTOR DAVID CHAPARRO CHAPARRO",
+      "codpar": 2,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "votos": 4559
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 2,
+      "candidato_codigo": "101",
+      "candidato": "JAIME RAUL SALAMANCA TORRES",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 2198
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 3,
+      "candidato_codigo": "102",
+      "candidato": "HERNEL DAVID ORTEGA GOMEZ",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 1558
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 4,
+      "candidato_codigo": "105",
+      "candidato": "RAMIRO BARRAGAN ADAME",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 1518
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 5,
+      "candidato_codigo": "106",
+      "candidato": "YAMIT NOE HURTADO NEIRA",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 1316
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 6,
+      "candidato_codigo": "101",
+      "candidato": "INGRID MARLEN SOGAMOSO ALFONSO",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 1148
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 7,
+      "candidato_codigo": "105",
+      "candidato": "NANCY YANETH ZAPATA PACHON",
+      "codpar": 120,
+      "partido": "PARTIDO 120",
+      "votos": 1136
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 8,
+      "candidato_codigo": "103",
+      "candidato": "JICLY ESGARDO MUTIS ISAZA",
+      "codpar": 10,
+      "partido": "CENTRO DEMOCRATICO",
+      "votos": 1064
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 9,
+      "candidato_codigo": "102",
+      "candidato": "EDUAR ALEXIS TRIANA RINCON",
+      "codpar": 10,
+      "partido": "CENTRO DEMOCRATICO",
+      "votos": 924
+    },
+    {
+      "municipio": "DUITAMA",
+      "posicion": 10,
+      "candidato_codigo": "103",
+      "candidato": "JOSE DARIO MAHECHA CASTILLO",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 920
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 1,
+      "candidato_codigo": "106",
+      "candidato": "YAMIT NOE HURTADO NEIRA",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 4756
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 2,
+      "candidato_codigo": "101",
+      "candidato": "JAIME RAUL SALAMANCA TORRES",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 1465
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 3,
+      "candidato_codigo": "106",
+      "candidato": "HECTOR DAVID CHAPARRO CHAPARRO",
+      "codpar": 2,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "votos": 1393
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 4,
+      "candidato_codigo": "102",
+      "candidato": "EDUAR ALEXIS TRIANA RINCON",
+      "codpar": 10,
+      "partido": "CENTRO DEMOCRATICO",
+      "votos": 869
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 5,
+      "candidato_codigo": "106",
+      "candidato": "WILDER IVAN SUESCA OCHOA",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 729
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 6,
+      "candidato_codigo": "105",
+      "candidato": "RAMIRO BARRAGAN ADAME",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 353
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 7,
+      "candidato_codigo": "101",
+      "candidato": "OSCAR LEONARDO AVILA ROMERO",
+      "codpar": 2,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "votos": 273
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 8,
+      "candidato_codigo": "105",
+      "candidato": "NANCY YANETH ZAPATA PACHON",
+      "codpar": 120,
+      "partido": "PARTIDO 120",
+      "votos": 268
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 9,
+      "candidato_codigo": "101",
+      "candidato": "INGRID MARLEN SOGAMOSO ALFONSO",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 195
+    },
+    {
+      "municipio": "PAIPA",
+      "posicion": 10,
+      "candidato_codigo": "102",
+      "candidato": "HERNEL DAVID ORTEGA GOMEZ",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 185
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 1,
+      "candidato_codigo": "106",
+      "candidato": "HECTOR DAVID CHAPARRO CHAPARRO",
+      "codpar": 2,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "votos": 5568
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 2,
+      "candidato_codigo": "105",
+      "candidato": "RAMIRO BARRAGAN ADAME",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 2771
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 3,
+      "candidato_codigo": "103",
+      "candidato": "DIANA PAOLA HERRERA NUÑEZ",
+      "codpar": 2,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "votos": 1962
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 4,
+      "candidato_codigo": "101",
+      "candidato": "JAIME RAUL SALAMANCA TORRES",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 1757
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 5,
+      "candidato_codigo": "101",
+      "candidato": "NADIA ALEXANDRA CARREÑO AVELLA",
+      "codpar": 122,
+      "partido": "PARTIDO 122",
+      "votos": 1736
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 6,
+      "candidato_codigo": "102",
+      "candidato": "FABIAN CAMILO ROJAS BARRERA",
+      "codpar": 122,
+      "partido": "PARTIDO 122",
+      "votos": 1380
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 7,
+      "candidato_codigo": "106",
+      "candidato": "YURY NEILL DIAZ ARANGUREN",
+      "codpar": 120,
+      "partido": "PARTIDO 120",
+      "votos": 1342
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 8,
+      "candidato_codigo": "101",
+      "candidato": "JAIRO ENRIQUE CASTIBLANCO PARRA",
+      "codpar": 120,
+      "partido": "PARTIDO 120",
+      "votos": 1319
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 9,
+      "candidato_codigo": "101",
+      "candidato": "OSCAR LEONARDO AVILA ROMERO",
+      "codpar": 2,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "votos": 1237
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "posicion": 10,
+      "candidato_codigo": "106",
+      "candidato": "YAMIT NOE HURTADO NEIRA",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 1201
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 1,
+      "candidato_codigo": "105",
+      "candidato": "RAMIRO BARRAGAN ADAME",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 4294
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 2,
+      "candidato_codigo": "101",
+      "candidato": "JAIME RAUL SALAMANCA TORRES",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 3986
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 3,
+      "candidato_codigo": "106",
+      "candidato": "YAMIT NOE HURTADO NEIRA",
+      "codpar": 5,
+      "partido": "ALIANZA VERDE",
+      "votos": 3933
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 4,
+      "candidato_codigo": "101",
+      "candidato": "INGRID MARLEN SOGAMOSO ALFONSO",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 2903
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 5,
+      "candidato_codigo": "102",
+      "candidato": "FABIAN CAMILO ROJAS BARRERA",
+      "codpar": 122,
+      "partido": "PARTIDO 122",
+      "votos": 2848
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 6,
+      "candidato_codigo": "106",
+      "candidato": "WILDER IVAN SUESCA OCHOA",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 2756
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 7,
+      "candidato_codigo": "106",
+      "candidato": "HECTOR DAVID CHAPARRO CHAPARRO",
+      "codpar": 2,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "votos": 2341
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 8,
+      "candidato_codigo": "103",
+      "candidato": "JOSE DARIO MAHECHA CASTILLO",
+      "codpar": 121,
+      "partido": "PARTIDO 121",
+      "votos": 2242
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 9,
+      "candidato_codigo": "101",
+      "candidato": "OSCAR LEONARDO AVILA ROMERO",
+      "codpar": 2,
+      "partido": "PARTIDO CONSERVADOR COLOMBIANO",
+      "votos": 2180
+    },
+    {
+      "municipio": "TUNJA",
+      "posicion": 10,
+      "candidato_codigo": "101",
+      "candidato": "JAIRO ENRIQUE CASTIBLANCO PARRA",
+      "codpar": 120,
+      "partido": "PARTIDO 120",
+      "votos": 1911
+    }
+  ],
+  "lideres_se": [
+    {
+      "municipio": "DUITAMA",
+      "codpar": 92,
+      "partido": "PACTO HISTORICO",
+      "votos": 15423
+    },
+    {
+      "municipio": "PAIPA",
+      "codpar": 57,
+      "partido": "ALIANZA VERDE",
+      "votos": 4161
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "codpar": 92,
+      "partido": "PACTO HISTORICO",
+      "votos": 13957
+    },
+    {
+      "municipio": "TUNJA",
+      "codpar": 92,
+      "partido": "PACTO HISTORICO",
+      "votos": 20651
+    }
+  ],
+  "arrastre_verde": [
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079010002",
+      "puesto": "ANTIGUO TERMINAL DE TRANSPORTE",
+      "votos_ca_verde": 439,
+      "votos_se_verde": 539,
+      "ratio": 1.2278
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079990050",
+      "puesto": "AVENDAÑOS",
+      "votos_ca_verde": 15,
+      "votos_se_verde": 19,
+      "ratio": 1.2667
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079980001",
+      "puesto": "CARCEL",
+      "votos_ca_verde": 6,
+      "votos_se_verde": 2,
+      "ratio": 0.3333
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079020002",
+      "puesto": "COL GUILLERMO LEON VALENCIA",
+      "votos_ca_verde": 838,
+      "votos_se_verde": 1200,
+      "ratio": 1.432
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079010004",
+      "puesto": "COL JESUS EUCARISTIA",
+      "votos_ca_verde": 243,
+      "votos_se_verde": 364,
+      "ratio": 1.4979
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079010006",
+      "puesto": "COL LA NUEVA FAMILIA",
+      "votos_ca_verde": 366,
+      "votos_se_verde": 495,
+      "ratio": 1.3525
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079010003",
+      "puesto": "COL SANTO T DE AQUINO SD PRIA 1",
+      "votos_ca_verde": 310,
+      "votos_se_verde": 371,
+      "ratio": 1.1968
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079010005",
+      "puesto": "COL SANTO T DE AQUINO SD PRIA 2",
+      "votos_ca_verde": 227,
+      "votos_se_verde": 344,
+      "ratio": 1.5154
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079020004",
+      "puesto": "COL.FRANCISCO DE PAULA SANTAN",
+      "votos_ca_verde": 369,
+      "votos_se_verde": 416,
+      "ratio": 1.1274
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079020001",
+      "puesto": "COLEGIO BOYACA",
+      "votos_ca_verde": 760,
+      "votos_se_verde": 924,
+      "ratio": 1.2158
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079020007",
+      "puesto": "COLEGIO JAIRO ANIBAL NIÑO",
+      "votos_ca_verde": 165,
+      "votos_se_verde": 159,
+      "ratio": 0.9636
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079010001",
+      "puesto": "COLEGIO SALESIANO",
+      "votos_ca_verde": 364,
+      "votos_se_verde": 472,
+      "ratio": 1.2967
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079900001",
+      "puesto": "COLEGIO SEMINARIO",
+      "votos_ca_verde": 439,
+      "votos_se_verde": 554,
+      "ratio": 1.262
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079020005",
+      "puesto": "COLEGIO SIMON BOLIVAR",
+      "votos_ca_verde": 435,
+      "votos_se_verde": 543,
+      "ratio": 1.2483
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079990040",
+      "puesto": "EL CARMEN",
+      "votos_ca_verde": 5,
+      "votos_se_verde": 7,
+      "ratio": 1.4
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079020006",
+      "puesto": "PARQUE LA ESPERANZA",
+      "votos_ca_verde": 323,
+      "votos_se_verde": 415,
+      "ratio": 1.2848
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079990020",
+      "puesto": "QUEBRADA DE BECERRA",
+      "votos_ca_verde": 52,
+      "votos_se_verde": 51,
+      "ratio": 0.9808
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079990070",
+      "puesto": "SALON COMUNAL TOCOGUA",
+      "votos_ca_verde": 62,
+      "votos_se_verde": 77,
+      "ratio": 1.2419
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079990007",
+      "puesto": "SAN ANTONIO NORTE",
+      "votos_ca_verde": 220,
+      "votos_se_verde": 221,
+      "ratio": 1.0045
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079990005",
+      "puesto": "SIRATA",
+      "votos_ca_verde": 39,
+      "votos_se_verde": 45,
+      "ratio": 1.1538
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079990010",
+      "puesto": "SURBA Y BONZA",
+      "votos_ca_verde": 220,
+      "votos_se_verde": 319,
+      "ratio": 1.45
+    },
+    {
+      "municipio": "DUITAMA",
+      "puesto_codigo": "0700079020003",
+      "puesto": "U.P.T.C.",
+      "votos_ca_verde": 610,
+      "votos_se_verde": 834,
+      "ratio": 1.3672
+    },
+    {
+      "municipio": "PAIPA",
+      "puesto_codigo": "0700181020001",
+      "puesto": "COLISEO MUNICIPAL DE DEPORTES DE PAIPA",
+      "votos_ca_verde": 2042,
+      "votos_se_verde": 1220,
+      "ratio": 0.5975
+    },
+    {
+      "municipio": "PAIPA",
+      "puesto_codigo": "0700181990015",
+      "puesto": "EL VENADO",
+      "votos_ca_verde": 25,
+      "votos_se_verde": 9,
+      "ratio": 0.36
+    },
+    {
+      "municipio": "PAIPA",
+      "puesto_codigo": "0700181020002",
+      "puesto": "I.E. EL ROSARIO SEDE CENTRAL",
+      "votos_ca_verde": 1546,
+      "votos_se_verde": 930,
+      "ratio": 0.6016
+    },
+    {
+      "municipio": "PAIPA",
+      "puesto_codigo": "0700181010002",
+      "puesto": "I.E.EL ROSARIO SEDE CAMPESTRE",
+      "votos_ca_verde": 963,
+      "votos_se_verde": 602,
+      "ratio": 0.6251
+    },
+    {
+      "municipio": "PAIPA",
+      "puesto_codigo": "0700181010001",
+      "puesto": "I.E.TOMAS VASQUEZ RODRIGUEZ",
+      "votos_ca_verde": 2017,
+      "votos_se_verde": 1183,
+      "ratio": 0.5865
+    },
+    {
+      "municipio": "PAIPA",
+      "puesto_codigo": "0700181990001",
+      "puesto": "PALERMO",
+      "votos_ca_verde": 332,
+      "votos_se_verde": 62,
+      "ratio": 0.1867
+    },
+    {
+      "municipio": "PAIPA",
+      "puesto_codigo": "0700181990038",
+      "puesto": "PANTANO DE VARGAS",
+      "votos_ca_verde": 246,
+      "votos_se_verde": 155,
+      "ratio": 0.6301
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277010005",
+      "puesto": "COL NZADO GUSTAVO JIMENEZ",
+      "votos_ca_verde": 276,
+      "votos_se_verde": 320,
+      "ratio": 1.1594
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277020006",
+      "puesto": "COL POLITÉCNICO",
+      "votos_ca_verde": 513,
+      "votos_se_verde": 553,
+      "ratio": 1.078
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277010002",
+      "puesto": "COL REYES PATRIA",
+      "votos_ca_verde": 553,
+      "votos_se_verde": 560,
+      "ratio": 1.0127
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277900001",
+      "puesto": "COLEGIO CELCO",
+      "votos_ca_verde": 485,
+      "votos_se_verde": 479,
+      "ratio": 0.9876
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277980001",
+      "puesto": "CÁRCEL DEL CIRCUITO",
+      "votos_ca_verde": 3,
+      "votos_se_verde": 3,
+      "ratio": 1.0
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277990003",
+      "puesto": "EL CRUCERO",
+      "votos_ca_verde": 12,
+      "votos_se_verde": 19,
+      "ratio": 1.5833
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277010004",
+      "puesto": "IE FRANCISCO DE PAULA SANTANDER",
+      "votos_ca_verde": 684,
+      "votos_se_verde": 708,
+      "ratio": 1.0351
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277020004",
+      "puesto": "IE INSEANDES",
+      "votos_ca_verde": 642,
+      "votos_se_verde": 642,
+      "ratio": 1.0
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277010001",
+      "puesto": "IE INTEGRADO JOAQUIN GONZALEZ CAM",
+      "votos_ca_verde": 896,
+      "votos_se_verde": 835,
+      "ratio": 0.9319
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277020001",
+      "puesto": "IE LIBERTADOR",
+      "votos_ca_verde": 752,
+      "votos_se_verde": 817,
+      "ratio": 1.0864
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277020002",
+      "puesto": "IE MAGDALENA",
+      "votos_ca_verde": 921,
+      "votos_se_verde": 953,
+      "ratio": 1.0347
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277020007",
+      "puesto": "IE SILVESTRE ARENAS",
+      "votos_ca_verde": 165,
+      "votos_se_verde": 156,
+      "ratio": 0.9455
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277020005",
+      "puesto": "IE SUGAMUXI",
+      "votos_ca_verde": 656,
+      "votos_se_verde": 675,
+      "ratio": 1.029
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277020003",
+      "puesto": "IEPAGS SEDE ROSARIO",
+      "votos_ca_verde": 722,
+      "votos_se_verde": 754,
+      "ratio": 1.0443
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277990002",
+      "puesto": "LA PLAYITA",
+      "votos_ca_verde": 15,
+      "votos_se_verde": 35,
+      "ratio": 2.3333
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277990004",
+      "puesto": "LAS CINTAS",
+      "votos_ca_verde": 12,
+      "votos_se_verde": 14,
+      "ratio": 1.1667
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277990001",
+      "puesto": "MORCA",
+      "votos_ca_verde": 51,
+      "votos_se_verde": 49,
+      "ratio": 0.9608
+    },
+    {
+      "municipio": "SOGAMOSO",
+      "puesto_codigo": "0700277010003",
+      "puesto": "UNIVERSIDAD DE BOYACA SEDE SOGAMOSO",
+      "votos_ca_verde": 728,
+      "votos_se_verde": 623,
+      "ratio": 0.8558
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001010005",
+      "puesto": "AUDITORIO GUSTAVO M CASTELLANOS COMFABOY",
+      "votos_ca_verde": 715,
+      "votos_se_verde": 778,
+      "ratio": 1.0881
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020002",
+      "puesto": "C.A.S.D. BARRIO SAN ANTONIO",
+      "votos_ca_verde": 651,
+      "votos_se_verde": 656,
+      "ratio": 1.0077
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001980001",
+      "puesto": "CARCEL",
+      "votos_ca_verde": 5,
+      "votos_se_verde": 5,
+      "ratio": 1.0
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001010003",
+      "puesto": "COL DE BOYACA SD JOSE IGNACIO DE MARQUEZ",
+      "votos_ca_verde": 493,
+      "votos_se_verde": 521,
+      "ratio": 1.0568
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001010001",
+      "puesto": "COL. BOYACA FCO DE PAULA SANTANDER",
+      "votos_ca_verde": 986,
+      "votos_se_verde": 990,
+      "ratio": 1.0041
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001010006",
+      "puesto": "COLEGIO SALESIANO MALDONADO",
+      "votos_ca_verde": 1083,
+      "votos_se_verde": 1142,
+      "ratio": 1.0545
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001030001",
+      "puesto": "COLISEO CUBIERTO MUNICIPAL",
+      "votos_ca_verde": 904,
+      "votos_se_verde": 914,
+      "ratio": 1.0111
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001030004",
+      "puesto": "COLISEO I.R.D.ET",
+      "votos_ca_verde": 821,
+      "votos_se_verde": 917,
+      "ratio": 1.1169
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001030002",
+      "puesto": "COLISEO MUNICIPAL COMFABOY",
+      "votos_ca_verde": 921,
+      "votos_se_verde": 949,
+      "ratio": 1.0304
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020006",
+      "puesto": "COLISEO SAN ANTONIO",
+      "votos_ca_verde": 564,
+      "votos_se_verde": 537,
+      "ratio": 0.9521
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001030006",
+      "puesto": "COLISEO UNIBOYACA",
+      "votos_ca_verde": 901,
+      "votos_se_verde": 888,
+      "ratio": 0.9856
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020011",
+      "puesto": "CTRO DE REHAB. INTEG. DE BOYACA - CRIB",
+      "votos_ca_verde": 9,
+      "votos_se_verde": 8,
+      "ratio": 0.8889
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020007",
+      "puesto": "I.E GUSTAVO ROJAS PINILLA SD CENTRAL",
+      "votos_ca_verde": 671,
+      "votos_se_verde": 762,
+      "ratio": 1.1356
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001030005",
+      "puesto": "I.E. ANTONIO JOSE SANDOVAL GOMEZ",
+      "votos_ca_verde": 327,
+      "votos_se_verde": 345,
+      "ratio": 1.055
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020009",
+      "puesto": "I.E. SILVINO RODRIGUEZ SD MANZANARES",
+      "votos_ca_verde": 126,
+      "votos_se_verde": 122,
+      "ratio": 0.9683
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001010002",
+      "puesto": "I.T. GONZALO SUAREZ RENDON SEDE CENTRAL",
+      "votos_ca_verde": 591,
+      "votos_se_verde": 619,
+      "ratio": 1.0474
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020004",
+      "puesto": "IE LIBERTADOR SIMON BOLIVAR SEDE CENTRAL",
+      "votos_ca_verde": 514,
+      "votos_se_verde": 573,
+      "ratio": 1.1148
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020008",
+      "puesto": "IE LIBERTADOR SIMON BOLIVAR SN FRANCISCO",
+      "votos_ca_verde": 397,
+      "votos_se_verde": 434,
+      "ratio": 1.0932
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020010",
+      "puesto": "IE NORMAL SUPERIOR SD JARDIN NACIONAL",
+      "votos_ca_verde": 275,
+      "votos_se_verde": 313,
+      "ratio": 1.1382
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001010004",
+      "puesto": "IES JUAN CASTELLANOS SD CRISANTO LUQUE",
+      "votos_ca_verde": 953,
+      "votos_se_verde": 936,
+      "ratio": 0.9822
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020003",
+      "puesto": "INEM CARLOS ARTURO TORRES SD CENTRAL",
+      "votos_ca_verde": 627,
+      "votos_se_verde": 612,
+      "ratio": 0.9761
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001030003",
+      "puesto": "N. S. LEONOR ALVAREZ PINZON PRIMARIA",
+      "votos_ca_verde": 205,
+      "votos_se_verde": 243,
+      "ratio": 1.1854
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001990021",
+      "puesto": "PUENTE DE BOYACA",
+      "votos_ca_verde": 53,
+      "votos_se_verde": 35,
+      "ratio": 0.6604
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001900001",
+      "puesto": "PUESTO CENSO (COL. BOY SAN AGUSTIN)",
+      "votos_ca_verde": 911,
+      "votos_se_verde": 908,
+      "ratio": 0.9967
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020001",
+      "puesto": "UNIVERSIDAD JUAN DE CASTELLANOS",
+      "votos_ca_verde": 1230,
+      "votos_se_verde": 1224,
+      "ratio": 0.9951
+    },
+    {
+      "municipio": "TUNJA",
+      "puesto_codigo": "0700001020005",
+      "puesto": "UNIVERSIDAD SANTO TOMAS",
+      "votos_ca_verde": 903,
+      "votos_se_verde": 865,
+      "ratio": 0.9579
+    }
+  ]
+}

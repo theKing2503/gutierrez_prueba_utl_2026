@@ -1,0 +1,1842 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta
+        http-equiv="Content-Type"
+        content="text/html; charset=utf-8"
+    >
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Resultados electorales Boyacá 2026</title>
+
+    <style>
+    :root {
+        --page-bg: #f3f1ec;
+        --page-bg-alt: #ebe8e1;
+
+        --surface: #ffffff;
+        --surface-alt: #f8f7f3;
+        --surface-raised: #ffffff;
+
+        --text-main: #18232f;
+        --text-soft: #52606d;
+        --text-muted: #7b8792;
+
+        --border: #d9d6cf;
+        --border-strong: #c6c1b8;
+
+        --header: #172b3a;
+        --header-secondary: #213d50;
+        --header-text: #ffffff;
+        --header-muted: #c8d3dc;
+
+        --accent: #284f68;
+        --accent-hover: #1f4056;
+        --accent-soft: #e7eef2;
+
+        --verde: #007c34;
+        --pacto: #7b2d8b;
+        --centro: #1e477d;
+        --conservador: #e07b00;
+
+        --tunja: #007c34;
+        --paipa: #c47a1c;
+        --sogamoso: #76527d;
+        --duitama: #3f6685;
+
+        --neutral: #78838e;
+        --danger: #a63a3a;
+        --success-soft: #e7f4ec;
+        --danger-soft: #f8eaea;
+
+        --grid: #dfe3e6;
+
+        --shadow-sm:
+            0 2px 7px rgba(27, 39, 51, 0.05);
+
+        --shadow-md:
+            0 10px 30px rgba(27, 39, 51, 0.08);
+
+        --shadow-lg:
+            0 18px 45px rgba(19, 34, 46, 0.13);
+
+        --radius-sm: 8px;
+        --radius-md: 14px;
+        --radius-lg: 20px;
+    }
+
+    body.dark {
+        --page-bg: #101820;
+        --page-bg-alt: #15212b;
+
+        --surface: #192631;
+        --surface-alt: #21313e;
+        --surface-raised: #223440;
+
+        --text-main: #edf2f5;
+        --text-soft: #b8c4cc;
+        --text-muted: #8fa0ac;
+
+        --border: #344754;
+        --border-strong: #455b69;
+
+        --header: #0d171f;
+        --header-secondary: #172a37;
+        --header-text: #f7fafc;
+        --header-muted: #acbac4;
+
+        --accent: #7fa4bb;
+        --accent-hover: #9bb8c9;
+        --accent-soft: #253b48;
+
+        --grid: #334753;
+
+        --success-soft: #173a29;
+        --danger-soft: #442525;
+
+        --shadow-sm:
+            0 2px 8px rgba(0, 0, 0, 0.18);
+
+        --shadow-md:
+            0 12px 30px rgba(0, 0, 0, 0.25);
+
+        --shadow-lg:
+            0 20px 48px rgba(0, 0, 0, 0.34);
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+        background: var(--page-bg);
+    }
+
+    body {
+        margin: 0;
+        min-width: 320px;
+        background:
+            radial-gradient(
+                circle at top right,
+                rgba(40, 79, 104, 0.08),
+                transparent 30%
+            ),
+            linear-gradient(
+                180deg,
+                var(--page-bg-alt) 0,
+                var(--page-bg) 320px
+            );
+        color: var(--text-main);
+        font-family:
+            "Segoe UI",
+            Inter,
+            Roboto,
+            Arial,
+            sans-serif;
+        line-height: 1.5;
+        transition:
+            background 0.25s ease,
+            color 0.25s ease;
+    }
+
+    button,
+    select {
+        font: inherit;
+    }
+
+    button:focus-visible,
+    select:focus-visible {
+        outline: 3px solid rgba(40, 79, 104, 0.24);
+        outline-offset: 2px;
+    }
+
+    .container {
+        width: min(1240px, calc(100% - 38px));
+        margin: 0 auto;
+    }
+
+    header {
+        position: relative;
+        overflow: hidden;
+        padding: 48px 0 38px;
+        background:
+            linear-gradient(
+                122deg,
+                var(--header) 0%,
+                var(--header-secondary) 68%,
+                #285269 100%
+            );
+        color: var(--header-text);
+        border-bottom:
+            4px solid var(--tunja);
+        box-shadow: var(--shadow-lg);
+    }
+
+    header::before {
+        content: "";
+        position: absolute;
+        top: -180px;
+        right: -120px;
+        width: 430px;
+        height: 430px;
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        border-radius: 50%;
+    }
+
+    header::after {
+        content: "";
+        position: absolute;
+        right: 130px;
+        bottom: -170px;
+        width: 310px;
+        height: 310px;
+        border: 1px solid rgba(255, 255, 255, 0.07);
+        border-radius: 50%;
+    }
+
+    .header-row {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 34px;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+        margin-top: 0;
+    }
+
+    h1 {
+        max-width: 790px;
+        margin-bottom: 12px;
+        font-size: clamp(2rem, 4.5vw, 3.45rem);
+        font-weight: 750;
+        line-height: 1.08;
+        letter-spacing: -0.045em;
+    }
+
+    h2 {
+        margin-bottom: 7px;
+        font-size: 1.38rem;
+        font-weight: 720;
+        line-height: 1.25;
+        letter-spacing: -0.018em;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    .subtitle {
+        max-width: 780px;
+        margin-bottom: 0;
+        color: var(--header-muted);
+        font-size: 1rem;
+        line-height: 1.65;
+    }
+
+    .actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 10px;
+        padding-top: 4px;
+    }
+
+    .button {
+        min-height: 44px;
+        padding: 10px 16px;
+        color: var(--header-text);
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.24);
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        font-size: 0.88rem;
+        font-weight: 650;
+        letter-spacing: 0.01em;
+        backdrop-filter: blur(8px);
+        transition:
+            transform 0.18s ease,
+            background 0.18s ease,
+            border-color 0.18s ease;
+    }
+
+    .button:hover {
+        transform: translateY(-2px);
+        background: rgba(255, 255, 255, 0.16);
+        border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    main {
+        padding: 34px 0 58px;
+    }
+
+    .kpi-grid {
+        display: grid;
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: -8px;
+        margin-bottom: 26px;
+    }
+
+    .kpi {
+        position: relative;
+        overflow: hidden;
+        min-height: 132px;
+        padding: 21px 22px;
+        background:
+            linear-gradient(
+                145deg,
+                var(--surface-raised),
+                var(--surface-alt)
+            );
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-md);
+        transition:
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
+    }
+
+    .kpi::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: var(--accent);
+    }
+
+    .kpi:nth-child(1)::before {
+        background: var(--tunja);
+    }
+
+    .kpi:nth-child(2)::before {
+        background: var(--duitama);
+    }
+
+    .kpi:nth-child(3)::before {
+        background: var(--paipa);
+    }
+
+    .kpi:nth-child(4)::before {
+        background: var(--sogamoso);
+    }
+
+    .kpi:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .kpi-label {
+        margin-bottom: 12px;
+        color: var(--text-muted);
+        font-size: 0.72rem;
+        font-weight: 750;
+        text-transform: uppercase;
+        letter-spacing: 0.09em;
+    }
+
+    .kpi-value {
+        color: var(--text-main);
+        font-size: clamp(1.5rem, 2.4vw, 2rem);
+        font-weight: 780;
+        line-height: 1.15;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .panel {
+        position: relative;
+        margin-bottom: 25px;
+        padding: 25px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-md);
+    }
+
+    .panel::before {
+        content: "";
+        position: absolute;
+        top: 25px;
+        left: 0;
+        width: 4px;
+        height: 48px;
+        background: var(--accent);
+        border-radius: 0 6px 6px 0;
+    }
+
+    .panel-header {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 22px;
+        margin-bottom: 22px;
+        padding-left: 10px;
+    }
+
+    .panel-description {
+        max-width: 780px;
+        margin-bottom: 0;
+        color: var(--text-soft);
+        font-size: 0.91rem;
+        line-height: 1.55;
+    }
+
+    .control {
+        display: grid;
+        gap: 7px;
+        min-width: 235px;
+    }
+
+    .control label {
+        color: var(--text-muted);
+        font-size: 0.7rem;
+        font-weight: 750;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+    }
+
+    select {
+        width: 100%;
+        min-height: 45px;
+        padding: 9px 38px 9px 13px;
+        color: var(--text-main);
+        background: var(--surface-alt);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        font-weight: 620;
+        box-shadow: var(--shadow-sm);
+    }
+
+    select:hover {
+        border-color: var(--accent);
+    }
+
+    .chart {
+        width: 100%;
+        min-height: 340px;
+        overflow-x: auto;
+        padding: 12px 8px 4px;
+        background:
+            linear-gradient(
+                180deg,
+                var(--surface-alt),
+                var(--surface)
+            );
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+    }
+
+    .chart svg {
+        display: block;
+        width: 100%;
+        min-width: 720px;
+        height: auto;
+    }
+
+    .municipio-grid {
+        display: grid;
+        grid-template-columns:
+            minmax(0, 2.15fr)
+            minmax(270px, 0.85fr);
+        gap: 20px;
+    }
+
+    .leader-card {
+        position: relative;
+        overflow: hidden;
+        height: fit-content;
+        min-height: 240px;
+        padding: 24px;
+        background:
+            linear-gradient(
+                155deg,
+                var(--surface-alt),
+                var(--surface)
+            );
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-sm);
+    }
+
+    .leader-card::after {
+        content: "";
+        position: absolute;
+        right: -50px;
+        bottom: -65px;
+        width: 150px;
+        height: 150px;
+        background: rgba(40, 79, 104, 0.06);
+        border-radius: 50%;
+    }
+
+    .leader-name {
+        position: relative;
+        z-index: 1;
+        margin: 8px 0 13px;
+        color: var(--text-main);
+        font-size: 1.22rem;
+        font-weight: 760;
+        line-height: 1.25;
+    }
+
+    .leader-code {
+        position: relative;
+        z-index: 1;
+        display: inline-flex;
+        align-items: center;
+        padding: 5px 10px;
+        color: #ffffff;
+        border-radius: 999px;
+        font-size: 0.71rem;
+        font-weight: 760;
+        letter-spacing: 0.04em;
+    }
+
+    .leader-votes {
+        position: relative;
+        z-index: 1;
+        margin-top: 24px;
+        color: var(--text-main);
+        font-size: 2rem;
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .leader-votes small {
+        display: block;
+        margin-top: 5px;
+        color: var(--text-muted);
+        font-size: 0.76rem;
+        font-weight: 620;
+        text-transform: uppercase;
+        letter-spacing: 0.055em;
+    }
+
+    .legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 16px;
+        padding: 12px 14px;
+        color: var(--text-soft);
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        font-size: 0.8rem;
+    }
+
+    .legend-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+    }
+
+    .legend-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        box-shadow:
+            0 0 0 3px rgba(120, 131, 142, 0.12);
+    }
+
+    .table-wrap {
+        overflow-x: auto;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-sm);
+    }
+
+    table {
+        width: 100%;
+        min-width: 780px;
+        border-collapse: collapse;
+    }
+
+    th,
+    td {
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--border);
+        text-align: left;
+        font-size: 0.84rem;
+    }
+
+    th {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        color: var(--text-soft);
+        background: var(--surface-alt);
+        font-size: 0.69rem;
+        font-weight: 780;
+        text-transform: uppercase;
+        letter-spacing: 0.075em;
+    }
+
+    tbody tr {
+        transition: background 0.15s ease;
+    }
+
+    tbody tr:nth-child(even) {
+        background: rgba(120, 131, 142, 0.035);
+    }
+
+    tbody tr:hover {
+        background: var(--accent-soft);
+    }
+
+    tbody tr:last-child td {
+        border-bottom: 0;
+    }
+
+    .number {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .ratio-high {
+        color: var(--verde);
+        font-weight: 780;
+    }
+
+    .ratio-low {
+        color: var(--danger);
+        font-weight: 780;
+    }
+
+    .footer-note {
+        margin-top: 30px;
+        padding-top: 18px;
+        color: var(--text-muted);
+        border-top: 1px solid var(--border);
+        font-size: 0.77rem;
+        text-align: center;
+    }
+
+    .empty {
+        padding: 46px 20px;
+        color: var(--text-muted);
+        text-align: center;
+    }
+
+    ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: var(--surface-alt);
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: var(--border-strong);
+        border: 2px solid var(--surface-alt);
+        border-radius: 999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: var(--text-muted);
+    }
+
+    @media (max-width: 980px) {
+        .kpi-grid {
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
+        }
+
+        .municipio-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .header-row,
+        .panel-header {
+            flex-direction: column;
+        }
+
+        .actions {
+            justify-content: flex-start;
+        }
+
+        .control {
+            width: 100%;
+        }
+    }
+
+    @media (max-width: 580px) {
+        .container {
+            width: min(100% - 22px, 1240px);
+        }
+
+        header {
+            padding: 34px 0 30px;
+        }
+
+        .kpi-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .panel {
+            padding: 19px 15px;
+            border-radius: var(--radius-md);
+        }
+
+        .panel::before {
+            top: 20px;
+        }
+
+        .panel-header {
+            padding-left: 7px;
+        }
+
+        .actions {
+            width: 100%;
+        }
+
+        .button {
+            flex: 1;
+        }
+    }
+</style>
+</head>
+
+<body>
+    <header>
+        <div class="container header-row">
+            <div>
+                <h1>Resultados electorales Boyacá 2026</h1>
+                <p class="subtitle">
+                    Comparativo municipal de Cámara, candidatos principales,
+                    liderazgo partidista en Senado y relación de arrastre
+                    electoral de Alianza Verde.
+                </p>
+            </div>
+
+            <div class="actions">
+                <button
+                    id="themeButton"
+                    class="button"
+                    type="button"
+                >
+                    Modo oscuro
+                </button>
+
+                <button
+                    id="csvButton"
+                    class="button"
+                    type="button"
+                >
+                    Exportar CSV
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section
+            id="kpis"
+            class="kpi-grid"
+            aria-label="Indicadores principales"
+        ></section>
+
+        <section class="panel">
+            <div class="panel-header">
+                <div>
+                    <h2>Comparativo de votos Cámara</h2>
+                    <p class="panel-description">
+                        Total de votos registrados para Cámara en los cuatro
+                        municipios analizados.
+                    </p>
+                </div>
+            </div>
+
+            <div
+                id="comparativoChart"
+                class="chart"
+                aria-label="Gráfico comparativo de votos de Cámara"
+            ></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-header">
+                <div>
+                    <h2>Análisis por municipio</h2>
+                    <p class="panel-description">
+                        Top 10 de candidatos a Cámara y partido líder en Senado.
+                    </p>
+                </div>
+
+                <div class="control">
+                    <label for="municipioSelect">
+                        Municipio
+                    </label>
+
+                    <select id="municipioSelect"></select>
+                </div>
+            </div>
+
+            <div class="municipio-grid">
+                <div
+                    id="candidatosChart"
+                    class="chart"
+                    aria-label="Top diez candidatos de Cámara"
+                ></div>
+
+                <aside
+                    id="leaderCard"
+                    class="leader-card"
+                ></aside>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-header">
+                <div>
+                    <h2>Arrastre electoral Alianza Verde</h2>
+                    <p class="panel-description">
+                        Ratio votos Senado Verde / votos Cámara Verde por puesto.
+                        La referencia 1,0 representa igualdad entre ambas
+                        corporaciones.
+                    </p>
+                </div>
+            </div>
+
+            <div
+                id="arrastreChart"
+                class="chart"
+                aria-label="Ratio de arrastre por puesto"
+            ></div>
+
+            <div class="legend">
+                <span class="legend-item">
+                    <span
+                        class="legend-dot"
+                        style="background:#007c34"
+                    ></span>
+                    Ratio por puesto
+                </span>
+
+                <span class="legend-item">
+                    <span
+                        class="legend-dot"
+                        style="background:#778391"
+                    ></span>
+                    Referencia 1,0
+                </span>
+            </div>
+
+            <div
+                id="arrastreTable"
+                class="table-wrap"
+                style="margin-top:18px"
+            ></div>
+        </section>
+
+        <p class="footer-note">
+            Fuente: resultados electorales procesados desde la API de la
+            Registraduría Nacional del Estado Civil.
+        </p>
+    </main>
+
+    <script id="dashboardData" type="application/json">
+
+
+
+
+{"meta":{"titulo":"Resultados electorales Boyac\u00e1 2026","municipios":["TUNJA","PAIPA","SOGAMOSO","DUITAMA"],"corporaciones":["CA","SE"],"homologacion_verde":{"codpar_ca":5,"codpar_se":57}},"comparativo_ca":[{"municipio":"TUNJA","votos_ca":72461},{"municipio":"PAIPA","votos_ca":16807},{"municipio":"SOGAMOSO","votos_ca":50881},{"municipio":"DUITAMA","votos_ca":48187}],"top_candidatos_ca":[{"municipio":"DUITAMA","posicion":1,"candidato_codigo":"106","candidato":"HECTOR DAVID CHAPARRO CHAPARRO","codpar":2,"partido":"PARTIDO CONSERVADOR COLOMBIANO","votos":4559},{"municipio":"DUITAMA","posicion":2,"candidato_codigo":"101","candidato":"JAIME RAUL SALAMANCA TORRES","codpar":5,"partido":"ALIANZA VERDE","votos":2198},{"municipio":"DUITAMA","posicion":3,"candidato_codigo":"102","candidato":"HERNEL DAVID ORTEGA GOMEZ","codpar":121,"partido":"PARTIDO 121","votos":1558},{"municipio":"DUITAMA","posicion":4,"candidato_codigo":"105","candidato":"RAMIRO BARRAGAN ADAME","codpar":5,"partido":"ALIANZA VERDE","votos":1518},{"municipio":"DUITAMA","posicion":5,"candidato_codigo":"106","candidato":"YAMIT NOE HURTADO NEIRA","codpar":5,"partido":"ALIANZA VERDE","votos":1316},{"municipio":"DUITAMA","posicion":6,"candidato_codigo":"101","candidato":"INGRID MARLEN SOGAMOSO ALFONSO","codpar":121,"partido":"PARTIDO 121","votos":1148},{"municipio":"DUITAMA","posicion":7,"candidato_codigo":"105","candidato":"NANCY YANETH ZAPATA PACHON","codpar":120,"partido":"PARTIDO 120","votos":1136},{"municipio":"DUITAMA","posicion":8,"candidato_codigo":"103","candidato":"JICLY ESGARDO MUTIS ISAZA","codpar":10,"partido":"CENTRO DEMOCRATICO","votos":1064},{"municipio":"DUITAMA","posicion":9,"candidato_codigo":"102","candidato":"EDUAR ALEXIS TRIANA RINCON","codpar":10,"partido":"CENTRO DEMOCRATICO","votos":924},{"municipio":"DUITAMA","posicion":10,"candidato_codigo":"103","candidato":"JOSE DARIO MAHECHA CASTILLO","codpar":121,"partido":"PARTIDO 121","votos":920},{"municipio":"PAIPA","posicion":1,"candidato_codigo":"106","candidato":"YAMIT NOE HURTADO NEIRA","codpar":5,"partido":"ALIANZA VERDE","votos":4756},{"municipio":"PAIPA","posicion":2,"candidato_codigo":"101","candidato":"JAIME RAUL SALAMANCA TORRES","codpar":5,"partido":"ALIANZA VERDE","votos":1465},{"municipio":"PAIPA","posicion":3,"candidato_codigo":"106","candidato":"HECTOR DAVID CHAPARRO CHAPARRO","codpar":2,"partido":"PARTIDO CONSERVADOR COLOMBIANO","votos":1393},{"municipio":"PAIPA","posicion":4,"candidato_codigo":"102","candidato":"EDUAR ALEXIS TRIANA RINCON","codpar":10,"partido":"CENTRO DEMOCRATICO","votos":869},{"municipio":"PAIPA","posicion":5,"candidato_codigo":"106","candidato":"WILDER IVAN SUESCA OCHOA","codpar":121,"partido":"PARTIDO 121","votos":729},{"municipio":"PAIPA","posicion":6,"candidato_codigo":"105","candidato":"RAMIRO BARRAGAN ADAME","codpar":5,"partido":"ALIANZA VERDE","votos":353},{"municipio":"PAIPA","posicion":7,"candidato_codigo":"101","candidato":"OSCAR LEONARDO AVILA ROMERO","codpar":2,"partido":"PARTIDO CONSERVADOR COLOMBIANO","votos":273},{"municipio":"PAIPA","posicion":8,"candidato_codigo":"105","candidato":"NANCY YANETH ZAPATA PACHON","codpar":120,"partido":"PARTIDO 120","votos":268},{"municipio":"PAIPA","posicion":9,"candidato_codigo":"101","candidato":"INGRID MARLEN SOGAMOSO ALFONSO","codpar":121,"partido":"PARTIDO 121","votos":195},{"municipio":"PAIPA","posicion":10,"candidato_codigo":"102","candidato":"HERNEL DAVID ORTEGA GOMEZ","codpar":121,"partido":"PARTIDO 121","votos":185},{"municipio":"SOGAMOSO","posicion":1,"candidato_codigo":"106","candidato":"HECTOR DAVID CHAPARRO CHAPARRO","codpar":2,"partido":"PARTIDO CONSERVADOR COLOMBIANO","votos":5568},{"municipio":"SOGAMOSO","posicion":2,"candidato_codigo":"105","candidato":"RAMIRO BARRAGAN ADAME","codpar":5,"partido":"ALIANZA VERDE","votos":2771},{"municipio":"SOGAMOSO","posicion":3,"candidato_codigo":"103","candidato":"DIANA PAOLA HERRERA NU\u00d1EZ","codpar":2,"partido":"PARTIDO CONSERVADOR COLOMBIANO","votos":1962},{"municipio":"SOGAMOSO","posicion":4,"candidato_codigo":"101","candidato":"JAIME RAUL SALAMANCA TORRES","codpar":5,"partido":"ALIANZA VERDE","votos":1757},{"municipio":"SOGAMOSO","posicion":5,"candidato_codigo":"101","candidato":"NADIA ALEXANDRA CARRE\u00d1O AVELLA","codpar":122,"partido":"PARTIDO 122","votos":1736},{"municipio":"SOGAMOSO","posicion":6,"candidato_codigo":"102","candidato":"FABIAN CAMILO ROJAS BARRERA","codpar":122,"partido":"PARTIDO 122","votos":1380},{"municipio":"SOGAMOSO","posicion":7,"candidato_codigo":"106","candidato":"YURY NEILL DIAZ ARANGUREN","codpar":120,"partido":"PARTIDO 120","votos":1342},{"municipio":"SOGAMOSO","posicion":8,"candidato_codigo":"101","candidato":"JAIRO ENRIQUE CASTIBLANCO PARRA","codpar":120,"partido":"PARTIDO 120","votos":1319},{"municipio":"SOGAMOSO","posicion":9,"candidato_codigo":"101","candidato":"OSCAR LEONARDO AVILA ROMERO","codpar":2,"partido":"PARTIDO CONSERVADOR COLOMBIANO","votos":1237},{"municipio":"SOGAMOSO","posicion":10,"candidato_codigo":"106","candidato":"YAMIT NOE HURTADO NEIRA","codpar":5,"partido":"ALIANZA VERDE","votos":1201},{"municipio":"TUNJA","posicion":1,"candidato_codigo":"105","candidato":"RAMIRO BARRAGAN ADAME","codpar":5,"partido":"ALIANZA VERDE","votos":4294},{"municipio":"TUNJA","posicion":2,"candidato_codigo":"101","candidato":"JAIME RAUL SALAMANCA TORRES","codpar":5,"partido":"ALIANZA VERDE","votos":3986},{"municipio":"TUNJA","posicion":3,"candidato_codigo":"106","candidato":"YAMIT NOE HURTADO NEIRA","codpar":5,"partido":"ALIANZA VERDE","votos":3933},{"municipio":"TUNJA","posicion":4,"candidato_codigo":"101","candidato":"INGRID MARLEN SOGAMOSO ALFONSO","codpar":121,"partido":"PARTIDO 121","votos":2903},{"municipio":"TUNJA","posicion":5,"candidato_codigo":"102","candidato":"FABIAN CAMILO ROJAS BARRERA","codpar":122,"partido":"PARTIDO 122","votos":2848},{"municipio":"TUNJA","posicion":6,"candidato_codigo":"106","candidato":"WILDER IVAN SUESCA OCHOA","codpar":121,"partido":"PARTIDO 121","votos":2756},{"municipio":"TUNJA","posicion":7,"candidato_codigo":"106","candidato":"HECTOR DAVID CHAPARRO CHAPARRO","codpar":2,"partido":"PARTIDO CONSERVADOR COLOMBIANO","votos":2341},{"municipio":"TUNJA","posicion":8,"candidato_codigo":"103","candidato":"JOSE DARIO MAHECHA CASTILLO","codpar":121,"partido":"PARTIDO 121","votos":2242},{"municipio":"TUNJA","posicion":9,"candidato_codigo":"101","candidato":"OSCAR LEONARDO AVILA ROMERO","codpar":2,"partido":"PARTIDO CONSERVADOR COLOMBIANO","votos":2180},{"municipio":"TUNJA","posicion":10,"candidato_codigo":"101","candidato":"JAIRO ENRIQUE CASTIBLANCO PARRA","codpar":120,"partido":"PARTIDO 120","votos":1911}],"lideres_se":[{"municipio":"DUITAMA","codpar":92,"partido":"PACTO HISTORICO","votos":15423},{"municipio":"PAIPA","codpar":57,"partido":"ALIANZA VERDE","votos":4161},{"municipio":"SOGAMOSO","codpar":92,"partido":"PACTO HISTORICO","votos":13957},{"municipio":"TUNJA","codpar":92,"partido":"PACTO HISTORICO","votos":20651}],"arrastre_verde":[{"municipio":"DUITAMA","puesto_codigo":"0700079010002","puesto":"ANTIGUO TERMINAL DE TRANSPORTE","votos_ca_verde":439,"votos_se_verde":539,"ratio":1.2278},{"municipio":"DUITAMA","puesto_codigo":"0700079990050","puesto":"AVENDA\u00d1OS","votos_ca_verde":15,"votos_se_verde":19,"ratio":1.2667},{"municipio":"DUITAMA","puesto_codigo":"0700079980001","puesto":"CARCEL","votos_ca_verde":6,"votos_se_verde":2,"ratio":0.3333},{"municipio":"DUITAMA","puesto_codigo":"0700079020002","puesto":"COL GUILLERMO LEON VALENCIA","votos_ca_verde":838,"votos_se_verde":1200,"ratio":1.432},{"municipio":"DUITAMA","puesto_codigo":"0700079010004","puesto":"COL JESUS EUCARISTIA","votos_ca_verde":243,"votos_se_verde":364,"ratio":1.4979},{"municipio":"DUITAMA","puesto_codigo":"0700079010006","puesto":"COL LA NUEVA FAMILIA","votos_ca_verde":366,"votos_se_verde":495,"ratio":1.3525},{"municipio":"DUITAMA","puesto_codigo":"0700079010003","puesto":"COL SANTO T DE AQUINO SD PRIA 1","votos_ca_verde":310,"votos_se_verde":371,"ratio":1.1968},{"municipio":"DUITAMA","puesto_codigo":"0700079010005","puesto":"COL SANTO T DE AQUINO SD PRIA 2","votos_ca_verde":227,"votos_se_verde":344,"ratio":1.5154},{"municipio":"DUITAMA","puesto_codigo":"0700079020004","puesto":"COL.FRANCISCO DE PAULA SANTAN","votos_ca_verde":369,"votos_se_verde":416,"ratio":1.1274},{"municipio":"DUITAMA","puesto_codigo":"0700079020001","puesto":"COLEGIO BOYACA","votos_ca_verde":760,"votos_se_verde":924,"ratio":1.2158},{"municipio":"DUITAMA","puesto_codigo":"0700079020007","puesto":"COLEGIO JAIRO ANIBAL NI\u00d1O","votos_ca_verde":165,"votos_se_verde":159,"ratio":0.9636},{"municipio":"DUITAMA","puesto_codigo":"0700079010001","puesto":"COLEGIO SALESIANO","votos_ca_verde":364,"votos_se_verde":472,"ratio":1.2967},{"municipio":"DUITAMA","puesto_codigo":"0700079900001","puesto":"COLEGIO SEMINARIO","votos_ca_verde":439,"votos_se_verde":554,"ratio":1.262},{"municipio":"DUITAMA","puesto_codigo":"0700079020005","puesto":"COLEGIO SIMON BOLIVAR","votos_ca_verde":435,"votos_se_verde":543,"ratio":1.2483},{"municipio":"DUITAMA","puesto_codigo":"0700079990040","puesto":"EL CARMEN","votos_ca_verde":5,"votos_se_verde":7,"ratio":1.4},{"municipio":"DUITAMA","puesto_codigo":"0700079020006","puesto":"PARQUE LA ESPERANZA","votos_ca_verde":323,"votos_se_verde":415,"ratio":1.2848},{"municipio":"DUITAMA","puesto_codigo":"0700079990020","puesto":"QUEBRADA DE BECERRA","votos_ca_verde":52,"votos_se_verde":51,"ratio":0.9808},{"municipio":"DUITAMA","puesto_codigo":"0700079990070","puesto":"SALON COMUNAL TOCOGUA","votos_ca_verde":62,"votos_se_verde":77,"ratio":1.2419},{"municipio":"DUITAMA","puesto_codigo":"0700079990007","puesto":"SAN ANTONIO NORTE","votos_ca_verde":220,"votos_se_verde":221,"ratio":1.0045},{"municipio":"DUITAMA","puesto_codigo":"0700079990005","puesto":"SIRATA","votos_ca_verde":39,"votos_se_verde":45,"ratio":1.1538},{"municipio":"DUITAMA","puesto_codigo":"0700079990010","puesto":"SURBA Y BONZA","votos_ca_verde":220,"votos_se_verde":319,"ratio":1.45},{"municipio":"DUITAMA","puesto_codigo":"0700079020003","puesto":"U.P.T.C.","votos_ca_verde":610,"votos_se_verde":834,"ratio":1.3672},{"municipio":"PAIPA","puesto_codigo":"0700181020001","puesto":"COLISEO MUNICIPAL DE DEPORTES DE PAIPA","votos_ca_verde":2042,"votos_se_verde":1220,"ratio":0.5975},{"municipio":"PAIPA","puesto_codigo":"0700181990015","puesto":"EL VENADO","votos_ca_verde":25,"votos_se_verde":9,"ratio":0.36},{"municipio":"PAIPA","puesto_codigo":"0700181020002","puesto":"I.E. EL ROSARIO SEDE CENTRAL","votos_ca_verde":1546,"votos_se_verde":930,"ratio":0.6016},{"municipio":"PAIPA","puesto_codigo":"0700181010002","puesto":"I.E.EL ROSARIO SEDE CAMPESTRE","votos_ca_verde":963,"votos_se_verde":602,"ratio":0.6251},{"municipio":"PAIPA","puesto_codigo":"0700181010001","puesto":"I.E.TOMAS VASQUEZ RODRIGUEZ","votos_ca_verde":2017,"votos_se_verde":1183,"ratio":0.5865},{"municipio":"PAIPA","puesto_codigo":"0700181990001","puesto":"PALERMO","votos_ca_verde":332,"votos_se_verde":62,"ratio":0.1867},{"municipio":"PAIPA","puesto_codigo":"0700181990038","puesto":"PANTANO DE VARGAS","votos_ca_verde":246,"votos_se_verde":155,"ratio":0.6301},{"municipio":"SOGAMOSO","puesto_codigo":"0700277010005","puesto":"COL NZADO GUSTAVO JIMENEZ","votos_ca_verde":276,"votos_se_verde":320,"ratio":1.1594},{"municipio":"SOGAMOSO","puesto_codigo":"0700277020006","puesto":"COL POLIT\u00c9CNICO","votos_ca_verde":513,"votos_se_verde":553,"ratio":1.078},{"municipio":"SOGAMOSO","puesto_codigo":"0700277010002","puesto":"COL REYES PATRIA","votos_ca_verde":553,"votos_se_verde":560,"ratio":1.0127},{"municipio":"SOGAMOSO","puesto_codigo":"0700277900001","puesto":"COLEGIO CELCO","votos_ca_verde":485,"votos_se_verde":479,"ratio":0.9876},{"municipio":"SOGAMOSO","puesto_codigo":"0700277980001","puesto":"C\u00c1RCEL DEL CIRCUITO","votos_ca_verde":3,"votos_se_verde":3,"ratio":1.0},{"municipio":"SOGAMOSO","puesto_codigo":"0700277990003","puesto":"EL CRUCERO","votos_ca_verde":12,"votos_se_verde":19,"ratio":1.5833},{"municipio":"SOGAMOSO","puesto_codigo":"0700277010004","puesto":"IE FRANCISCO DE PAULA SANTANDER","votos_ca_verde":684,"votos_se_verde":708,"ratio":1.0351},{"municipio":"SOGAMOSO","puesto_codigo":"0700277020004","puesto":"IE INSEANDES","votos_ca_verde":642,"votos_se_verde":642,"ratio":1.0},{"municipio":"SOGAMOSO","puesto_codigo":"0700277010001","puesto":"IE INTEGRADO JOAQUIN GONZALEZ CAM","votos_ca_verde":896,"votos_se_verde":835,"ratio":0.9319},{"municipio":"SOGAMOSO","puesto_codigo":"0700277020001","puesto":"IE LIBERTADOR","votos_ca_verde":752,"votos_se_verde":817,"ratio":1.0864},{"municipio":"SOGAMOSO","puesto_codigo":"0700277020002","puesto":"IE MAGDALENA","votos_ca_verde":921,"votos_se_verde":953,"ratio":1.0347},{"municipio":"SOGAMOSO","puesto_codigo":"0700277020007","puesto":"IE SILVESTRE ARENAS","votos_ca_verde":165,"votos_se_verde":156,"ratio":0.9455},{"municipio":"SOGAMOSO","puesto_codigo":"0700277020005","puesto":"IE SUGAMUXI","votos_ca_verde":656,"votos_se_verde":675,"ratio":1.029},{"municipio":"SOGAMOSO","puesto_codigo":"0700277020003","puesto":"IEPAGS SEDE ROSARIO","votos_ca_verde":722,"votos_se_verde":754,"ratio":1.0443},{"municipio":"SOGAMOSO","puesto_codigo":"0700277990002","puesto":"LA PLAYITA","votos_ca_verde":15,"votos_se_verde":35,"ratio":2.3333},{"municipio":"SOGAMOSO","puesto_codigo":"0700277990004","puesto":"LAS CINTAS","votos_ca_verde":12,"votos_se_verde":14,"ratio":1.1667},{"municipio":"SOGAMOSO","puesto_codigo":"0700277990001","puesto":"MORCA","votos_ca_verde":51,"votos_se_verde":49,"ratio":0.9608},{"municipio":"SOGAMOSO","puesto_codigo":"0700277010003","puesto":"UNIVERSIDAD DE BOYACA SEDE SOGAMOSO","votos_ca_verde":728,"votos_se_verde":623,"ratio":0.8558},{"municipio":"TUNJA","puesto_codigo":"0700001010005","puesto":"AUDITORIO GUSTAVO M CASTELLANOS COMFABOY","votos_ca_verde":715,"votos_se_verde":778,"ratio":1.0881},{"municipio":"TUNJA","puesto_codigo":"0700001020002","puesto":"C.A.S.D. BARRIO SAN ANTONIO","votos_ca_verde":651,"votos_se_verde":656,"ratio":1.0077},{"municipio":"TUNJA","puesto_codigo":"0700001980001","puesto":"CARCEL","votos_ca_verde":5,"votos_se_verde":5,"ratio":1.0},{"municipio":"TUNJA","puesto_codigo":"0700001010003","puesto":"COL DE BOYACA SD JOSE IGNACIO DE MARQUEZ","votos_ca_verde":493,"votos_se_verde":521,"ratio":1.0568},{"municipio":"TUNJA","puesto_codigo":"0700001010001","puesto":"COL. BOYACA FCO DE PAULA SANTANDER","votos_ca_verde":986,"votos_se_verde":990,"ratio":1.0041},{"municipio":"TUNJA","puesto_codigo":"0700001010006","puesto":"COLEGIO SALESIANO MALDONADO","votos_ca_verde":1083,"votos_se_verde":1142,"ratio":1.0545},{"municipio":"TUNJA","puesto_codigo":"0700001030001","puesto":"COLISEO CUBIERTO MUNICIPAL","votos_ca_verde":904,"votos_se_verde":914,"ratio":1.0111},{"municipio":"TUNJA","puesto_codigo":"0700001030004","puesto":"COLISEO I.R.D.ET","votos_ca_verde":821,"votos_se_verde":917,"ratio":1.1169},{"municipio":"TUNJA","puesto_codigo":"0700001030002","puesto":"COLISEO MUNICIPAL COMFABOY","votos_ca_verde":921,"votos_se_verde":949,"ratio":1.0304},{"municipio":"TUNJA","puesto_codigo":"0700001020006","puesto":"COLISEO SAN ANTONIO","votos_ca_verde":564,"votos_se_verde":537,"ratio":0.9521},{"municipio":"TUNJA","puesto_codigo":"0700001030006","puesto":"COLISEO UNIBOYACA","votos_ca_verde":901,"votos_se_verde":888,"ratio":0.9856},{"municipio":"TUNJA","puesto_codigo":"0700001020011","puesto":"CTRO DE REHAB. INTEG. DE BOYACA - CRIB","votos_ca_verde":9,"votos_se_verde":8,"ratio":0.8889},{"municipio":"TUNJA","puesto_codigo":"0700001020007","puesto":"I.E GUSTAVO ROJAS PINILLA SD CENTRAL","votos_ca_verde":671,"votos_se_verde":762,"ratio":1.1356},{"municipio":"TUNJA","puesto_codigo":"0700001030005","puesto":"I.E. ANTONIO JOSE SANDOVAL GOMEZ","votos_ca_verde":327,"votos_se_verde":345,"ratio":1.055},{"municipio":"TUNJA","puesto_codigo":"0700001020009","puesto":"I.E. SILVINO RODRIGUEZ SD MANZANARES","votos_ca_verde":126,"votos_se_verde":122,"ratio":0.9683},{"municipio":"TUNJA","puesto_codigo":"0700001010002","puesto":"I.T. GONZALO SUAREZ RENDON SEDE CENTRAL","votos_ca_verde":591,"votos_se_verde":619,"ratio":1.0474},{"municipio":"TUNJA","puesto_codigo":"0700001020004","puesto":"IE LIBERTADOR SIMON BOLIVAR SEDE CENTRAL","votos_ca_verde":514,"votos_se_verde":573,"ratio":1.1148},{"municipio":"TUNJA","puesto_codigo":"0700001020008","puesto":"IE LIBERTADOR SIMON BOLIVAR SN FRANCISCO","votos_ca_verde":397,"votos_se_verde":434,"ratio":1.0932},{"municipio":"TUNJA","puesto_codigo":"0700001020010","puesto":"IE NORMAL SUPERIOR SD JARDIN NACIONAL","votos_ca_verde":275,"votos_se_verde":313,"ratio":1.1382},{"municipio":"TUNJA","puesto_codigo":"0700001010004","puesto":"IES JUAN CASTELLANOS SD CRISANTO LUQUE","votos_ca_verde":953,"votos_se_verde":936,"ratio":0.9822},{"municipio":"TUNJA","puesto_codigo":"0700001020003","puesto":"INEM CARLOS ARTURO TORRES SD CENTRAL","votos_ca_verde":627,"votos_se_verde":612,"ratio":0.9761},{"municipio":"TUNJA","puesto_codigo":"0700001030003","puesto":"N. S. LEONOR ALVAREZ PINZON PRIMARIA","votos_ca_verde":205,"votos_se_verde":243,"ratio":1.1854},{"municipio":"TUNJA","puesto_codigo":"0700001990021","puesto":"PUENTE DE BOYACA","votos_ca_verde":53,"votos_se_verde":35,"ratio":0.6604},{"municipio":"TUNJA","puesto_codigo":"0700001900001","puesto":"PUESTO CENSO (COL. BOY SAN AGUSTIN)","votos_ca_verde":911,"votos_se_verde":908,"ratio":0.9967},{"municipio":"TUNJA","puesto_codigo":"0700001020001","puesto":"UNIVERSIDAD JUAN DE CASTELLANOS","votos_ca_verde":1230,"votos_se_verde":1224,"ratio":0.9951},{"municipio":"TUNJA","puesto_codigo":"0700001020005","puesto":"UNIVERSIDAD SANTO TOMAS","votos_ca_verde":903,"votos_se_verde":865,"ratio":0.9579}]}
+
+    
+    
+    
+    </script>
+
+    <script>
+        "use strict";
+
+        const DATA = JSON.parse(
+            document.getElementById(
+                "dashboardData"
+            ).textContent
+        );
+
+        const COLORS = {
+            5: "#007C34",
+            57: "#007C34",
+            87: "#7B2D8B",
+            92: "#7B2D8B",
+            10: "#1E477D",
+            2: "#E07B00"
+        };
+
+        const FALLBACK_COLOR = "#778391";
+
+        const state = {
+            municipio:
+                DATA.meta.municipios[0] || "TUNJA"
+        };
+
+        const formatNumber = new Intl.NumberFormat(
+            "es-CO"
+        );
+
+        const formatRatio = new Intl.NumberFormat(
+            "es-CO",
+            {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            }
+        );
+
+        function partyColor(codpar) {
+            return COLORS[Number(codpar)]
+                || FALLBACK_COLOR;
+        }
+
+        function escapeHtml(value) {
+            return String(value)
+                .replaceAll("&", "&amp;")
+                .replaceAll("<", "&lt;")
+                .replaceAll(">", "&gt;")
+                .replaceAll('"', "&quot;")
+                .replaceAll("'", "&#039;");
+        }
+
+        function svgText(value) {
+            return escapeHtml(value);
+        }
+
+        function getCss(variable) {
+            return getComputedStyle(
+                document.body
+            ).getPropertyValue(variable).trim();
+        }
+
+        function truncate(value, limit) {
+            const text = String(value);
+
+            return text.length > limit
+                ? text.slice(0, limit - 1) + "?"
+                : text;
+        }
+
+        function renderKpis() {
+            const totalCa = DATA.comparativo_ca.reduce(
+                (sum, item) =>
+                    sum + Number(item.votos_ca || 0),
+                0
+            );
+
+            const puestos =
+                DATA.arrastre_verde.length;
+
+            const ratios = DATA.arrastre_verde
+                .map(item => Number(item.ratio))
+                .filter(Number.isFinite);
+
+            const promedio = ratios.length
+                ? ratios.reduce(
+                    (sum, value) => sum + value,
+                    0
+                ) / ratios.length
+                : 0;
+
+            const cards = [
+                {
+                    label: "Municipios",
+                    value: DATA.meta.municipios.length
+                },
+                {
+                    label: "Votos Cámara",
+                    value: formatNumber.format(totalCa)
+                },
+                {
+                    label: "Puestos analizados",
+                    value: puestos
+                },
+                {
+                    label: "Ratio Verde promedio",
+                    value: formatRatio.format(promedio)
+                }
+            ];
+
+            document.getElementById(
+                "kpis"
+            ).innerHTML = cards.map(
+                card => `
+                    <article class="kpi">
+                        <div class="kpi-label">
+                            ${escapeHtml(card.label)}
+                        </div>
+                        <div class="kpi-value">
+                            ${escapeHtml(card.value)}
+                        </div>
+                    </article>
+                `
+            ).join("");
+        }
+
+        function renderVerticalBarChart(
+            targetId,
+            rows
+        ) {
+            const target =
+                document.getElementById(targetId);
+
+            if (!rows.length) {
+                target.innerHTML =
+                    '<div class="empty">Sin datos disponibles.</div>';
+                return;
+            }
+
+            const width = 960;
+            const height = 410;
+            const margin = {
+                top: 28,
+                right: 24,
+                bottom: 72,
+                left: 86
+            };
+
+            const plotWidth =
+                width - margin.left - margin.right;
+
+            const plotHeight =
+                height - margin.top - margin.bottom;
+
+            const maximum = Math.max(
+                ...rows.map(row =>
+                    Number(row.votos_ca)
+                )
+            );
+
+            const step = plotWidth / rows.length;
+            const barWidth = Math.min(
+                120,
+                step * 0.58
+            );
+
+            const textColor = getCss("--text-main");
+            const muted = getCss("--text-muted");
+            const grid = getCss("--grid");
+
+            const ticks = 5;
+            let elements = "";
+
+            for (
+                let index = 0;
+                index <= ticks;
+                index += 1
+            ) {
+                const value =
+                    maximum * index / ticks;
+
+                const y =
+                    margin.top
+                    + plotHeight
+                    - plotHeight * index / ticks;
+
+                elements += `
+                    <line
+                        x1="${margin.left}"
+                        y1="${y}"
+                        x2="${width - margin.right}"
+                        y2="${y}"
+                        stroke="${grid}"
+                        stroke-width="1"
+                    />
+
+                    <text
+                        x="${margin.left - 12}"
+                        y="${y + 4}"
+                        fill="${muted}"
+                        font-size="12"
+                        text-anchor="end"
+                    >
+                        ${svgText(
+                            formatNumber.format(
+                                Math.round(value)
+                            )
+                        )}
+                    </text>
+                `;
+            }
+
+            rows.forEach((row, index) => {
+                const value =
+                    Number(row.votos_ca);
+
+                const barHeight =
+                    maximum > 0
+                        ? value / maximum * plotHeight
+                        : 0;
+
+                const x =
+                    margin.left
+                    + step * index
+                    + (step - barWidth) / 2;
+
+                const y =
+                    margin.top
+                    + plotHeight
+                    - barHeight;
+
+                const municipalityColors = {
+                    TUNJA: "#007C34",
+                    PAIPA: "#C47A1C",
+                    SOGAMOSO: "#76527D",
+                    DUITAMA: "#3F6685"
+                };
+
+                const color =
+                    municipalityColors[row.municipio]
+                    || "#78838E";
+
+                elements += `
+                    <rect
+                        x="${x}"
+                        y="${y}"
+                        width="${barWidth}"
+                        height="${barHeight}"
+                        rx="8"
+                        fill="${color}"
+                    >
+                        <title>
+                            ${svgText(row.municipio)}:
+                            ${svgText(
+                                formatNumber.format(value)
+                            )}
+                        </title>
+                    </rect>
+
+                    <text
+                        x="${x + barWidth / 2}"
+                        y="${Math.max(18, y - 9)}"
+                        fill="${textColor}"
+                        font-size="13"
+                        font-weight="700"
+                        text-anchor="middle"
+                    >
+                        ${svgText(
+                            formatNumber.format(value)
+                        )}
+                    </text>
+
+                    <text
+                        x="${x + barWidth / 2}"
+                        y="${height - 30}"
+                        fill="${textColor}"
+                        font-size="13"
+                        font-weight="700"
+                        text-anchor="middle"
+                    >
+                        ${svgText(row.municipio)}
+                    </text>
+                `;
+            });
+
+            target.innerHTML = `
+                <svg
+                    viewBox="0 0 ${width} ${height}"
+                    role="img"
+                >
+                    ${elements}
+                </svg>
+            `;
+        }
+
+        function renderHorizontalBarChart(
+            targetId,
+            rows
+        ) {
+            const target =
+                document.getElementById(targetId);
+
+            if (!rows.length) {
+                target.innerHTML =
+                    '<div class="empty">Sin datos disponibles.</div>';
+                return;
+            }
+
+            const width = 980;
+            const height = 510;
+            const margin = {
+                top: 18,
+                right: 90,
+                bottom: 35,
+                left: 255
+            };
+
+            const plotWidth =
+                width - margin.left - margin.right;
+
+            const rowHeight =
+                (height - margin.top - margin.bottom)
+                / rows.length;
+
+            const maximum = Math.max(
+                ...rows.map(row =>
+                    Number(row.votos)
+                )
+            );
+
+            const textColor = getCss("--text-main");
+            const muted = getCss("--text-muted");
+            const grid = getCss("--grid");
+
+            let elements = "";
+
+            for (
+                let index = 0;
+                index <= 5;
+                index += 1
+            ) {
+                const x =
+                    margin.left
+                    + plotWidth * index / 5;
+
+                const value =
+                    maximum * index / 5;
+
+                elements += `
+                    <line
+                        x1="${x}"
+                        y1="${margin.top}"
+                        x2="${x}"
+                        y2="${height - margin.bottom}"
+                        stroke="${grid}"
+                        stroke-width="1"
+                    />
+
+                    <text
+                        x="${x}"
+                        y="${height - 10}"
+                        fill="${muted}"
+                        font-size="11"
+                        text-anchor="middle"
+                    >
+                        ${svgText(
+                            formatNumber.format(
+                                Math.round(value)
+                            )
+                        )}
+                    </text>
+                `;
+            }
+
+            rows.forEach((row, index) => {
+                const value =
+                    Number(row.votos);
+
+                const barWidth =
+                    maximum > 0
+                        ? value / maximum * plotWidth
+                        : 0;
+
+                const y =
+                    margin.top
+                    + index * rowHeight
+                    + rowHeight * 0.18;
+
+                const heightBar =
+                    rowHeight * 0.64;
+
+                const color =
+                    partyColor(row.codpar);
+
+                elements += `
+                    <text
+                        x="${margin.left - 12}"
+                        y="${y + heightBar / 2 + 4}"
+                        fill="${textColor}"
+                        font-size="12"
+                        text-anchor="end"
+                    >
+                        ${svgText(
+                            `${row.posicion}. `
+                            + truncate(row.candidato, 28)
+                        )}
+                    </text>
+
+                    <rect
+                        x="${margin.left}"
+                        y="${y}"
+                        width="${barWidth}"
+                        height="${heightBar}"
+                        rx="6"
+                        fill="${color}"
+                    >
+                        <title>
+                            ${svgText(row.candidato)}
+                            ? ${svgText(row.partido)}
+                            ? ${svgText(
+                                formatNumber.format(value)
+                            )} votos
+                        </title>
+                    </rect>
+
+                    <text
+                        x="${Math.min(
+                            width - 10,
+                            margin.left + barWidth + 8
+                        )}"
+                        y="${y + heightBar / 2 + 4}"
+                        fill="${textColor}"
+                        font-size="12"
+                        font-weight="700"
+                    >
+                        ${svgText(
+                            formatNumber.format(value)
+                        )}
+                    </text>
+                `;
+            });
+
+            target.innerHTML = `
+                <svg
+                    viewBox="0 0 ${width} ${height}"
+                    role="img"
+                >
+                    ${elements}
+                </svg>
+            `;
+        }
+
+        function renderRatioChart(
+            targetId,
+            rows
+        ) {
+            const target =
+                document.getElementById(targetId);
+
+            if (!rows.length) {
+                target.innerHTML =
+                    '<div class="empty">Sin datos disponibles.</div>';
+                return;
+            }
+
+            const width = Math.max(
+                940,
+                rows.length * 44
+            );
+
+            const height = 430;
+            const margin = {
+                top: 30,
+                right: 30,
+                bottom: 145,
+                left: 70
+            };
+
+            const plotWidth =
+                width - margin.left - margin.right;
+
+            const plotHeight =
+                height - margin.top - margin.bottom;
+
+            const ratios = rows.map(
+                row => Number(row.ratio)
+            );
+
+            const maximum = Math.max(
+                1.2,
+                ...ratios
+            ) * 1.08;
+
+            const minimum = Math.min(
+                0,
+                ...ratios
+            );
+
+            const yScale = value =>
+                margin.top
+                + (
+                    maximum - value
+                ) / (
+                    maximum - minimum
+                ) * plotHeight;
+
+            const xStep =
+                rows.length > 1
+                    ? plotWidth / (rows.length - 1)
+                    : plotWidth;
+
+            const textColor = getCss("--text-main");
+            const muted = getCss("--text-muted");
+            const grid = getCss("--grid");
+
+            let elements = "";
+
+            for (
+                let index = 0;
+                index <= 5;
+                index += 1
+            ) {
+                const value =
+                    minimum
+                    + (
+                        maximum - minimum
+                    ) * index / 5;
+
+                const y = yScale(value);
+
+                elements += `
+                    <line
+                        x1="${margin.left}"
+                        y1="${y}"
+                        x2="${width - margin.right}"
+                        y2="${y}"
+                        stroke="${grid}"
+                        stroke-width="1"
+                    />
+
+                    <text
+                        x="${margin.left - 10}"
+                        y="${y + 4}"
+                        fill="${muted}"
+                        font-size="11"
+                        text-anchor="end"
+                    >
+                        ${svgText(
+                            formatRatio.format(value)
+                        )}
+                    </text>
+                `;
+            }
+
+            const referenceY = yScale(1);
+
+            elements += `
+                <line
+                    x1="${margin.left}"
+                    y1="${referenceY}"
+                    x2="${width - margin.right}"
+                    y2="${referenceY}"
+                    stroke="${muted}"
+                    stroke-width="2"
+                    stroke-dasharray="8 6"
+                />
+
+                <text
+                    x="${width - margin.right}"
+                    y="${referenceY - 8}"
+                    fill="${muted}"
+                    font-size="12"
+                    text-anchor="end"
+                >
+                    Referencia 1,0
+                </text>
+            `;
+
+            const points = rows.map(
+                (row, index) => {
+                    const x =
+                        margin.left
+                        + index * xStep;
+
+                    const y =
+                        yScale(Number(row.ratio));
+
+                    return `${x},${y}`;
+                }
+            ).join(" ");
+
+            elements += `
+                <polyline
+                    points="${points}"
+                    fill="none"
+                    stroke="#007C34"
+                    stroke-width="3"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                />
+            `;
+
+            rows.forEach((row, index) => {
+                const ratio =
+                    Number(row.ratio);
+
+                const x =
+                    margin.left
+                    + index * xStep;
+
+                const y = yScale(ratio);
+
+                elements += `
+                    <circle
+                        cx="${x}"
+                        cy="${y}"
+                        r="5"
+                        fill="#007C34"
+                        stroke="white"
+                        stroke-width="2"
+                    >
+                        <title>
+                            ${svgText(row.puesto)}:
+                            ${svgText(
+                                formatRatio.format(ratio)
+                            )}
+                        </title>
+                    </circle>
+
+                    <text
+                        x="${x}"
+                        y="${height - 126}"
+                        fill="${textColor}"
+                        font-size="10"
+                        text-anchor="end"
+                        transform="
+                            rotate(
+                                -58
+                                ${x}
+                                ${height - 126}
+                            )
+                        "
+                    >
+                        ${svgText(
+                            truncate(row.puesto, 24)
+                        )}
+                    </text>
+                `;
+            });
+
+            target.innerHTML = `
+                <svg
+                    viewBox="0 0 ${width} ${height}"
+                    role="img"
+                >
+                    ${elements}
+                </svg>
+            `;
+        }
+
+        function renderLeader(municipio) {
+            const leader = DATA.lideres_se.find(
+                item => item.municipio === municipio
+            );
+
+            const target =
+                document.getElementById("leaderCard");
+
+            if (!leader) {
+                target.innerHTML =
+                    '<div class="empty">Sin datos de Senado.</div>';
+                return;
+            }
+
+            target.innerHTML = `
+                <div class="kpi-label">
+                    Partido líder Senado
+                </div>
+
+                <div class="leader-name">
+                    ${escapeHtml(leader.partido)}
+                </div>
+
+                <span
+                    class="leader-code"
+                    style="
+                        background:
+                        ${partyColor(leader.codpar)}
+                    "
+                >
+                    CODPAR ${escapeHtml(leader.codpar)}
+                </span>
+
+                <div class="leader-votes">
+                    ${formatNumber.format(
+                        Number(leader.votos)
+                    )}
+                    <small>votos consolidados</small>
+                </div>
+            `;
+        }
+
+        function renderRatioTable(rows) {
+            const target =
+                document.getElementById(
+                    "arrastreTable"
+                );
+
+            if (!rows.length) {
+                target.innerHTML =
+                    '<div class="empty">Sin datos disponibles.</div>';
+                return;
+            }
+
+            target.innerHTML = `
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Puesto</th>
+                            <th>Código</th>
+                            <th class="number">CA Verde</th>
+                            <th class="number">SE Verde</th>
+                            <th class="number">Ratio</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        ${rows.map(row => {
+                            const ratio =
+                                Number(row.ratio);
+
+                            const ratioClass =
+                                ratio >= 1
+                                    ? "ratio-high"
+                                    : "ratio-low";
+
+                            return `
+                                <tr>
+                                    <td>
+                                        ${escapeHtml(row.puesto)}
+                                    </td>
+                                    <td>
+                                        ${escapeHtml(
+                                            row.puesto_codigo
+                                        )}
+                                    </td>
+                                    <td class="number">
+                                        ${formatNumber.format(
+                                            Number(
+                                                row.votos_ca_verde
+                                            )
+                                        )}
+                                    </td>
+                                    <td class="number">
+                                        ${formatNumber.format(
+                                            Number(
+                                                row.votos_se_verde
+                                            )
+                                        )}
+                                    </td>
+                                    <td
+                                        class="
+                                            number
+                                            ${ratioClass}
+                                        "
+                                    >
+                                        ${formatRatio.format(
+                                            ratio
+                                        )}
+                                    </td>
+                                </tr>
+                            `;
+                        }).join("")}
+                    </tbody>
+                </table>
+            `;
+        }
+
+        function updateMunicipio() {
+            const municipio = state.municipio;
+
+            const candidates =
+                DATA.top_candidatos_ca.filter(
+                    item =>
+                        item.municipio === municipio
+                );
+
+            const ratios =
+                DATA.arrastre_verde.filter(
+                    item =>
+                        item.municipio === municipio
+                );
+
+            renderHorizontalBarChart(
+                "candidatosChart",
+                candidates
+            );
+
+            renderLeader(municipio);
+
+            renderRatioChart(
+                "arrastreChart",
+                ratios
+            );
+
+            renderRatioTable(ratios);
+        }
+
+        function renderMunicipioSelector() {
+            const select =
+                document.getElementById(
+                    "municipioSelect"
+                );
+
+            select.innerHTML =
+                DATA.meta.municipios.map(
+                    municipio => `
+                        <option
+                            value="${escapeHtml(municipio)}"
+                        >
+                            ${escapeHtml(municipio)}
+                        </option>
+                    `
+                ).join("");
+
+            select.value = state.municipio;
+
+            select.addEventListener(
+                "change",
+                event => {
+                    state.municipio =
+                        event.target.value;
+
+                    updateMunicipio();
+                }
+            );
+        }
+
+        function csvCell(value) {
+            const text = String(
+                value ?? ""
+            ).replaceAll('"', '""');
+
+            return `"${text}"`;
+        }
+
+        function exportCsv() {
+            const rows = DATA.arrastre_verde.filter(
+                item =>
+                    item.municipio
+                    === state.municipio
+            );
+
+            const header = [
+                "municipio",
+                "puesto_codigo",
+                "puesto",
+                "votos_ca_verde",
+                "votos_se_verde",
+                "ratio"
+            ];
+
+            const lines = [
+                header.map(csvCell).join(";"),
+                ...rows.map(row =>
+                    header.map(
+                        field => csvCell(row[field])
+                    ).join(";")
+                )
+            ];
+
+            const content =
+                "\ufeff" + lines.join("\r\n");
+
+            const blob = new Blob(
+                [content],
+                {
+                    type:
+                        "text/csv;charset=utf-8"
+                }
+            );
+
+            const url =
+                URL.createObjectURL(blob);
+
+            const anchor =
+                document.createElement("a");
+
+            anchor.href = url;
+            anchor.download =
+                `arrastre_verde_${
+                    state.municipio.toLowerCase()
+                }.csv`;
+
+            document.body.appendChild(anchor);
+            anchor.click();
+            anchor.remove();
+
+            URL.revokeObjectURL(url);
+        }
+
+        function toggleTheme() {
+            document.body.classList.toggle(
+                "dark"
+            );
+
+            const dark =
+                document.body.classList.contains(
+                    "dark"
+                );
+
+            localStorage.setItem(
+                "dashboard-theme",
+                dark ? "dark" : "light"
+            );
+
+            document.getElementById(
+                "themeButton"
+            ).textContent = dark
+                ? "Modo claro"
+                : "Modo oscuro";
+
+            renderVerticalBarChart(
+                "comparativoChart",
+                DATA.comparativo_ca
+            );
+
+            updateMunicipio();
+        }
+
+        function initializeTheme() {
+            const stored =
+                localStorage.getItem(
+                    "dashboard-theme"
+                );
+
+            if (stored === "dark") {
+                document.body.classList.add(
+                    "dark"
+                );
+
+                document.getElementById(
+                    "themeButton"
+                ).textContent =
+                    "Modo claro";
+            }
+        }
+
+        function initialize() {
+            initializeTheme();
+            renderKpis();
+            renderMunicipioSelector();
+
+            renderVerticalBarChart(
+                "comparativoChart",
+                DATA.comparativo_ca
+            );
+
+            updateMunicipio();
+
+            document.getElementById(
+                "themeButton"
+            ).addEventListener(
+                "click",
+                toggleTheme
+            );
+
+            document.getElementById(
+                "csvButton"
+            ).addEventListener(
+                "click",
+                exportCsv
+            );
+        }
+
+        initialize();
+    </script>
+</body>
+</html>

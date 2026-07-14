@@ -1,0 +1,435 @@
+{
+  "meta": {
+    "nombre": "FERNEY DAVID GUTIERREZ SANDOVAL",
+    "email": "fgutierrezs@unal.edu.co",
+    "repositorio": "https://github.com/theKing2503/gutierrez_prueba_utl_2026",
+    "generado_utc": "2026-07-14T05:19:41.322399+00:00",
+    "version": "1.0"
+  },
+  "estado_general": "OK",
+  "archivos": {
+    "ok": true,
+    "faltantes": [],
+    "archivos": [
+      {
+        "archivo": "README.md",
+        "existe": true,
+        "bytes": 13096
+      },
+      {
+        "archivo": "requirements.txt",
+        "existe": true,
+        "bytes": 106
+      },
+      {
+        "archivo": "scraper.py",
+        "existe": true,
+        "bytes": 91
+      },
+      {
+        "archivo": "scraper/scraper.py",
+        "existe": true,
+        "bytes": 25934
+      },
+      {
+        "archivo": "db/schema.sql",
+        "existe": true,
+        "bytes": 3395
+      },
+      {
+        "archivo": "db/etl.py",
+        "existe": true,
+        "bytes": 8280
+      },
+      {
+        "archivo": "db/puestos_2026.db",
+        "existe": true,
+        "bytes": 216522752
+      },
+      {
+        "archivo": "sql/tarea_3_1.sql",
+        "existe": true,
+        "bytes": 2144
+      },
+      {
+        "archivo": "sql/tarea_3_2.sql",
+        "existe": true,
+        "bytes": 2018
+      },
+      {
+        "archivo": "sql/tarea_3_3.sql",
+        "existe": true,
+        "bytes": 3161
+      },
+      {
+        "archivo": "dashboard/export_data.py",
+        "existe": true,
+        "bytes": 8524
+      },
+      {
+        "archivo": "dashboard/data.json",
+        "existe": true,
+        "bytes": 25964
+      },
+      {
+        "archivo": "dashboard/index.html",
+        "existe": true,
+        "bytes": 65345
+      },
+      {
+        "archivo": "viz/heatmap.py",
+        "existe": true,
+        "bytes": 6404
+      },
+      {
+        "archivo": "viz/scatter.py",
+        "existe": true,
+        "bytes": 5144
+      },
+      {
+        "archivo": "viz/heatmap_municipios.png",
+        "existe": true,
+        "bytes": 184631
+      },
+      {
+        "archivo": "viz/scatter_ca_se.png",
+        "existe": true,
+        "bytes": 315755
+      }
+    ]
+  },
+  "base_datos": {
+    "ok": true,
+    "conteos": {
+      "municipios": 4,
+      "puestos": 73,
+      "mesas": 1107,
+      "partidos": 25,
+      "candidatos": 1127,
+      "resultados": 1247589,
+      "carga_log": 5326
+    },
+    "municipios": {
+      "DUITAMA": 287,
+      "PAIPA": 95,
+      "SOGAMOSO": 301,
+      "TUNJA": 424
+    },
+    "corporaciones": {
+      "CA": 1107,
+      "SE": 1107
+    },
+    "duplicados_mesa_candidato": 0,
+    "errores_claves_foraneas": 0,
+    "integridad": "ok",
+    "partido_lider_senado": [
+      {
+        "municipio": "DUITAMA",
+        "codpar": 92,
+        "partido": "PACTO HISTORICO",
+        "votos": 15423
+      },
+      {
+        "municipio": "PAIPA",
+        "codpar": 57,
+        "partido": "ALIANZA VERDE",
+        "votos": 4161
+      },
+      {
+        "municipio": "SOGAMOSO",
+        "codpar": 92,
+        "partido": "PACTO HISTORICO",
+        "votos": 13957
+      },
+      {
+        "municipio": "TUNJA",
+        "codpar": 92,
+        "partido": "PACTO HISTORICO",
+        "votos": 20651
+      }
+    ],
+    "tamano_db_bytes": 216522752,
+    "tamano_db_mb": 206.49
+  },
+  "sql": [
+    {
+      "reto": "3.1",
+      "archivo": "sql/tarea_3_1.sql",
+      "ok": true,
+      "filas": 73,
+      "columnas": [
+        "municipio",
+        "puesto_codigo",
+        "puesto",
+        "votos_ca_verde",
+        "votos_se_verde",
+        "ratio_arrastre"
+      ],
+      "muestra": [
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079010005",
+          "puesto": "COL SANTO T DE AQUINO SD PRIA 2",
+          "votos_ca_verde": 227,
+          "votos_se_verde": 344,
+          "ratio_arrastre": 1.5154
+        },
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079010004",
+          "puesto": "COL JESUS EUCARISTIA",
+          "votos_ca_verde": 243,
+          "votos_se_verde": 364,
+          "ratio_arrastre": 1.4979
+        },
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079990010",
+          "puesto": "SURBA Y BONZA",
+          "votos_ca_verde": 220,
+          "votos_se_verde": 319,
+          "ratio_arrastre": 1.45
+        },
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079020002",
+          "puesto": "COL GUILLERMO LEON VALENCIA",
+          "votos_ca_verde": 838,
+          "votos_se_verde": 1200,
+          "ratio_arrastre": 1.432
+        },
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079990040",
+          "puesto": "EL CARMEN",
+          "votos_ca_verde": 5,
+          "votos_se_verde": 7,
+          "ratio_arrastre": 1.4
+        }
+      ],
+      "error": null
+    },
+    {
+      "reto": "3.2",
+      "archivo": "sql/tarea_3_2.sql",
+      "ok": true,
+      "filas": 3780,
+      "columnas": [
+        "municipio",
+        "puesto_codigo",
+        "puesto",
+        "mesa",
+        "corporacion",
+        "codpar",
+        "partido",
+        "candidato_codigo",
+        "candidato",
+        "votos_candidato",
+        "votos_partido",
+        "proporcion",
+        "porcentaje_partido"
+      ],
+      "muestra": [
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079010002",
+          "puesto": "ANTIGUO TERMINAL DE TRANSPORTE",
+          "mesa": 1,
+          "corporacion": "CA",
+          "codpar": 137,
+          "partido": "PARTIDO 137",
+          "candidato_codigo": "106",
+          "candidato": "RICARDO ANTONIO AGUDELO GUIZA",
+          "votos_candidato": 1,
+          "votos_partido": 1,
+          "proporcion": 1.0,
+          "porcentaje_partido": 100.0
+        },
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079010002",
+          "puesto": "ANTIGUO TERMINAL DE TRANSPORTE",
+          "mesa": 1,
+          "corporacion": "SE",
+          "codpar": 170,
+          "partido": "PARTIDO 170",
+          "candidato_codigo": "3",
+          "candidato": "SANDRA RAMIREZ LOBO SILVA",
+          "votos_candidato": 1,
+          "votos_partido": 1,
+          "proporcion": 1.0,
+          "porcentaje_partido": 100.0
+        },
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079010002",
+          "puesto": "ANTIGUO TERMINAL DE TRANSPORTE",
+          "mesa": 1,
+          "corporacion": "SE",
+          "codpar": 55,
+          "partido": "PARTIDO 55",
+          "candidato_codigo": "5",
+          "candidato": "ALEJO VERGEL AREVALO",
+          "votos_candidato": 1,
+          "votos_partido": 1,
+          "proporcion": 1.0,
+          "porcentaje_partido": 100.0
+        },
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079010002",
+          "puesto": "ANTIGUO TERMINAL DE TRANSPORTE",
+          "mesa": 2,
+          "corporacion": "CA",
+          "codpar": 137,
+          "partido": "PARTIDO 137",
+          "candidato_codigo": "106",
+          "candidato": "RICARDO ANTONIO AGUDELO GUIZA",
+          "votos_candidato": 1,
+          "votos_partido": 1,
+          "proporcion": 1.0,
+          "porcentaje_partido": 100.0
+        },
+        {
+          "municipio": "DUITAMA",
+          "puesto_codigo": "0700079010002",
+          "puesto": "ANTIGUO TERMINAL DE TRANSPORTE",
+          "mesa": 3,
+          "corporacion": "CA",
+          "codpar": 15,
+          "partido": "PARTIDO 15",
+          "candidato_codigo": "102",
+          "candidato": "JAVIER ARAQUE ELAICA",
+          "votos_candidato": 1,
+          "votos_partido": 1,
+          "proporcion": 1.0,
+          "porcentaje_partido": 100.0
+        }
+      ],
+      "error": null
+    },
+    {
+      "reto": "3.3",
+      "archivo": "sql/tarea_3_3.sql",
+      "ok": true,
+      "filas": 5,
+      "columnas": [
+        "candidato_codigo",
+        "candidato",
+        "codpar_ca",
+        "partido_ca",
+        "codpar_se_homologado",
+        "votos_ca_consolidados",
+        "atribucion_se_consolidada",
+        "mesas_con_aporte"
+      ],
+      "muestra": [
+        {
+          "candidato_codigo": "106",
+          "candidato": "YAMIT NOE HURTADO NEIRA",
+          "codpar_ca": 5,
+          "partido_ca": "ALIANZA VERDE",
+          "codpar_se_homologado": 57,
+          "votos_ca_consolidados": 11206,
+          "atribucion_se_consolidada": 9670.75,
+          "mesas_con_aporte": 1104
+        },
+        {
+          "candidato_codigo": "101",
+          "candidato": "JAIME RAUL SALAMANCA TORRES",
+          "codpar_ca": 5,
+          "partido_ca": "ALIANZA VERDE",
+          "codpar_se_homologado": 57,
+          "votos_ca_consolidados": 9406,
+          "atribucion_se_consolidada": 9586.69,
+          "mesas_con_aporte": 1104
+        },
+        {
+          "candidato_codigo": "105",
+          "candidato": "RAMIRO BARRAGAN ADAME",
+          "codpar_ca": 5,
+          "partido_ca": "ALIANZA VERDE",
+          "codpar_se_homologado": 57,
+          "votos_ca_consolidados": 8936,
+          "atribucion_se_consolidada": 9415.79,
+          "mesas_con_aporte": 1104
+        },
+        {
+          "candidato_codigo": "106",
+          "candidato": "HECTOR DAVID CHAPARRO CHAPARRO",
+          "codpar_ca": 2,
+          "partido_ca": "PARTIDO CONSERVADOR COLOMBIANO",
+          "codpar_se_homologado": 2,
+          "votos_ca_consolidados": 13861,
+          "atribucion_se_consolidada": 7749.2,
+          "mesas_con_aporte": 1104
+        },
+        {
+          "candidato_codigo": "102",
+          "candidato": "EDUAR ALEXIS TRIANA RINCON",
+          "codpar_ca": 10,
+          "partido_ca": "CENTRO DEMOCRATICO",
+          "codpar_se_homologado": 10,
+          "votos_ca_consolidados": 4440,
+          "atribucion_se_consolidada": 6647.95,
+          "mesas_con_aporte": 1095
+        }
+      ],
+      "error": null
+    }
+  ],
+  "dashboard": {
+    "ok": true,
+    "conteos": {
+      "comparativo_ca": 4,
+      "top_candidatos_ca": 40,
+      "lideres_se": 4,
+      "arrastre_verde": 73
+    },
+    "datos_incrustados": true,
+    "error_datos_incrustados": null,
+    "modo_oscuro": true,
+    "exportar_csv": true,
+    "colores_obligatorios": true,
+    "tamano_html_bytes": 65345
+  },
+  "visualizaciones": {
+    "ok": true,
+    "archivos": {
+      "heatmap_municipios.png": {
+        "existe": true,
+        "bytes": 184631
+      },
+      "scatter_ca_se.png": {
+        "existe": true,
+        "bytes": 315755
+      }
+    },
+    "salida_scatter": "r=0.960 | pendiente=0.930 | n_mesas=1107",
+    "metricas_scatter": {
+      "r": 0.96,
+      "pendiente": 0.93,
+      "n_mesas": 1107
+    },
+    "codigo_retorno_scatter": 0
+  },
+  "readme": {
+    "ok": true,
+    "encabezados": {
+      "# GUTIERREZ — Prueba Técnica UTL Senado 2026": true,
+      "## Candidato": true,
+      "## Instalación": true,
+      "## Pipeline de ejecución": true,
+      "## API": true,
+      "## Municipios en la BD": true,
+      "## Hallazgos principales": true,
+      "## Bonus implementados": true
+    },
+    "marcadores_pendientes": [],
+    "datos_candidato": {
+      "FERNEY DAVID GUTIERREZ SANDOVAL": true,
+      "fgutierrezs@unal.edu.co": true,
+      "https://github.com/theKing2503/gutierrez_prueba_utl_2026": true
+    }
+  }
+}
